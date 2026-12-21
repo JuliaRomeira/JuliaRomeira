@@ -1,9 +1,9 @@
 {
   "username": "JuliaRomeira",
-  "generated_at": "2026-12-20T15:17:04.202159Z",
-  "total": 253,
-  "active_days": 94,
-  "current_streak": 10,
+  "generated_at": "2026-12-21T19:06:23.480523Z",
+  "total": 254,
+  "active_days": 95,
+  "current_streak": 11,
   "longest_streak": 47,
   "best_day": {
     "date": "2026-10-06",
@@ -61,7 +61,7 @@
     },
     {
       "month": "2026-12",
-      "total": 18
+      "total": 19
     }
   ],
   "days": [
@@ -1887,6 +1887,11 @@
     },
     {
       "date": "2026-12-20",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-21",
       "count": 0,
       "level": 0
     }
